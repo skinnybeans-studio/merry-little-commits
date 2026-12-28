@@ -190,7 +190,7 @@ function wireAudio(lesson,root){
  player.onerror=()=>{status.textContent='This audio could not play. Try a different file format.';};
  const included={stack:'现代前端工程',js:'TSX 代码与降级 UI',react:'React 状态更新与重新渲染',trace:'追踪数据流',web:'点击 Save 后数据去哪了',repo:'安全改报错文案',git:'改的代码去哪了',ship:'代码合并后如何真正上线'};
  if(included[lesson.id]){
-  player.src='/audio/'+lesson.id+'.m4a';player.hidden=true;ui.hidden=false;
+  player.src='./audio/'+lesson.id+'.m4a';player.hidden=true;ui.hidden=false;
   description.textContent='想听着学？这是这节课的播客版。';
 
  }
@@ -237,7 +237,7 @@ function delivery(l){
  });
 }
 async function runCode(code){
- const frame=document.createElement('iframe');frame.hidden=true;frame.title='Isolated code runner';frame.sandbox='allow-scripts';frame.src='/runner.html';
+ const frame=document.createElement('iframe');frame.hidden=true;frame.title='Isolated code runner';frame.sandbox='allow-scripts';frame.src='./runner.html';
  const token=crypto.randomUUID();
  return new Promise((resolve,reject)=>{
  const done=(err,result)=>{clearTimeout(timeout);removeEventListener('message',receive);frame.remove();err?reject(Error(err)):resolve(result);};

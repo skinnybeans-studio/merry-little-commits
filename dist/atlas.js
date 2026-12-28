@@ -224,7 +224,7 @@ export function wireAtlas(root, lessons, initialRecords, tools) {
     if(button.dataset.gift==='notes'){
       result.hidden=true;openGift();
     } else if(button.dataset.gift==='project') {
-      result.innerHTML=`<h3>Things I made</h3><p>Your practice workspace and saved exercise results.</p><a href="/practice/" target="_blank" rel="noopener">Agent Directory project ↗</a><div class="gift-links">${practiceIds.map(id=>`<a href="#${id}">${lessons.find(item=>item.id===id).title} · ${records()[id]?.done?'complete':'continue'} ↗</a>`).join('')}</div>`;
+      result.innerHTML=`<h3>Things I made</h3><p>Your practice workspace and saved exercise results.</p><a href="./practice/" target="_blank" rel="noopener">Agent Directory project ↗</a><div class="gift-links">${practiceIds.map(id=>`<a href="#${id}">${lessons.find(item=>item.id===id).title} · ${records()[id]?.done?'complete':'continue'} ↗</a>`).join('')}</div>`;
     } else {
       result.innerHTML=`<h3>My listening collection</h3><p>Select a lesson to listen to its episode.</p><div class="gift-links">${learningIds.map(id=>`<button data-open-audio="${id}">${lessons.find(item=>item.id===id).title} ↗</button>`).join('')}</div>`;
       result.querySelectorAll('[data-open-audio]').forEach(item=>item.onclick=()=>{openLesson(item.dataset.openAudio);reader.scrollIntoView({behavior:'smooth',block:'start'});});
