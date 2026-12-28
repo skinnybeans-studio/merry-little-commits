@@ -1,0 +1,12 @@
+<!doctype html><meta charset="utf-8"><script>
+addEventListener('message',e=>{
+ if(e.source!==parent||!e.data||typeof e.data.code!=='string')return;
+ const {code,cases,token}=e.data;
+ const blob=new Blob(['"use strict";\n'+code+'\n;self.onmessage=async e=>{const results=[];for(const c of e.data){try{const actual=await filterAgents(c.agents,c.query);results.push({...c,actual,ok:JSON.stringify(actual)===JSON.stringify(c.expected)});}catch(err){results.push({...c,error:String(err),ok:false});}}postMessage(results);};'],{type:'text/javascript'});
+ const url=URL.createObjectURL(blob),w=new Worker(url);
+ const finish=result=>{clearTimeout(timer);w.terminate();URL.revokeObjectURL(url);parent.postMessage({token,result},'*');};
+ const timer=setTimeout(()=>finish('Execution timed out.'),1800);
+ w.onmessage=m=>finish(m.data);w.onerror=e=>finish(e.message||'The code could not run. Check the function syntax.');
+ w.postMessage(cases);
+});
+</script>

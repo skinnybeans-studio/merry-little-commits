@@ -1,0 +1,615 @@
+:root{--paper:#f8f9fc;--white:#fff;--ink:#182133;--muted:#535e72;--line:#dce2ed;--blue:#334db1;--soft:#edf1ff;--mono:ui-monospace,SFMono-Regular,Consolas,monospace;font:15px/1.55 system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--paper)}
+*{box-sizing:border-box}body{margin:0}a{color:var(--blue)}a:hover{text-decoration:underline}button,input,textarea{font:inherit}button,.primary{cursor:pointer;border:1px solid var(--line);background:white;color:var(--ink);border-radius:7px;padding:8px 12px;font-weight:620;text-decoration:none;display:inline-block}button:hover:not(:disabled),button[aria-pressed=true]{border-color:#899ae3;background:var(--soft);color:var(--blue)}button:disabled{cursor:default;opacity:.52}a.primary,button.primary{background:var(--blue);color:white;border-color:var(--blue);text-decoration:none}a.primary:hover,button.primary:hover:not(:disabled){background:#253985;color:white}:focus-visible{outline:3px solid #5a72d7;outline-offset:3px}.skip,.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.skip:focus{width:auto;height:auto;clip-path:none;top:10px;left:10px;z-index:9;background:white;padding:8px}.shell{min-height:100vh;display:grid;grid-template-columns:226px minmax(0,1fr)}#nav{position:sticky;top:0;height:100vh;background:#fff;border-right:1px solid var(--line);padding:24px 15px;display:flex;flex-direction:column}.brand{display:flex;align-items:center;gap:10px;padding:0 8px 24px}.brand b{font-size:19px;letter-spacing:-.04em;display:block}.brand small,.navgroup,.side-foot,.eyebrow,.section-label,.local,footer{font:650 10px/1.4 var(--mono);letter-spacing:.11em;color:var(--muted)}.mark{background:var(--blue);color:white;width:35px;height:35px;border-radius:8px;display:grid;place-items:center;font:700 19px var(--mono)}.navgroup{margin:19px 9px 8px}nav a{display:flex;align-items:center;gap:10px;color:var(--muted);font-weight:600;text-decoration:none;padding:8px 9px;border-radius:6px;margin:2px 0}nav a.active{background:var(--soft);color:var(--blue)}.nav-icon{width:21px;font:650 13px var(--mono)}.side-foot{margin-top:auto;padding:10px 8px;letter-spacing:.03em}.dot,.agent i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#a16b27;margin-right:7px}.dot.on,.agent i{background:#27805e}#top{height:60px;padding:0 clamp(18px,4vw,55px);display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);font-size:13px;background:#fff;color:var(--muted)}#top b{margin:0 6px;color:#a2aabd}main{max-width:1390px;margin:auto;padding:36px clamp(18px,4vw,55px) 50px;outline:none}h1,h2,h3,p{margin-top:0}h1{font-size:clamp(34px,5vw,64px);letter-spacing:-.065em;line-height:1.04;margin:9px 0 17px}h2{font-size:24px;letter-spacing:-.038em;line-height:1.2;margin-bottom:12px}h3{font-size:17px;letter-spacing:-.02em;margin-bottom:8px}.eyebrow,.section-label{color:var(--blue)}.section-label{margin-bottom:8px}.lede{font-size:17px;color:var(--muted);max-width:80ch;margin-bottom:27px}.hero{background:#eff2fb;border:1px solid #dae2f5;border-radius:13px;display:grid;grid-template-columns:minmax(0,1fr) 31%;padding:clamp(23px,4vw,47px);align-items:center}.hero h1 span{color:var(--blue)}.hero p{max-width:53ch;color:var(--muted);margin-bottom:22px}.hero-art{color:#4d62ad}.hero-art svg{width:100%;height:auto}.progress-bar{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:20px;padding:17px 20px;margin:16px 0 32px;background:white;border:1px solid var(--line);border-radius:9px}.track{height:7px;border-radius:12px;background:#e8edf9;overflow:hidden}.track i{display:block;height:100%;background:var(--blue)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:10px}.section-head h2{margin:4px 0 0}.subtle{font-weight:650;font-size:13px;text-decoration:none}.day-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.panel{background:#fff;border:1px solid var(--line);border-radius:10px;min-width:0}.pad{padding:clamp(15px,2.5vw,27px);margin-bottom:15px}.day-head{padding:16px 16px 8px}.lesson-row{display:grid;grid-template-columns:auto minmax(0,1fr) auto auto;gap:8px;padding:11px 15px;border-top:1px solid var(--line);align-items:center;color:var(--ink);text-decoration:none;font-size:13px}.lesson-row small,.muted,.tutor small{color:var(--muted)}.lesson-dot{color:#68738a}.lesson-dot.done,.pass{color:#176647}.fail{color:#9d382e}.lesson-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(290px,37%);gap:15px;align-items:start}.lesson-body{min-width:0}main>.subtle+.eyebrow{margin-top:17px}.flow,.actions,.stage-list{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0}.flow button,.stage-list button{font:650 12px var(--mono)}.flow button:not(:last-child)::after{content:' →';color:#6475b0}.callout,.scenario,.preview{margin-top:13px;padding:13px;background:#f2f5fd;border-radius:7px}.callout p,.scenario p:last-child{margin-bottom:0}.choices{display:grid;gap:7px}.choices button{text-align:left}.choices span{font:700 12px var(--mono);color:var(--blue);margin-right:9px}textarea,input{border:1px solid #c8d1e0;border-radius:7px;padding:9px;background:white;color:var(--ink)}textarea{display:block;width:100%;min-height:102px;resize:vertical;margin-bottom:8px}details{border-top:1px solid var(--line);margin-top:14px;padding-top:10px}summary{cursor:pointer;font-weight:650;color:var(--blue)}details p{margin:9px 0}.tutor{position:sticky;top:14px;overflow:hidden}.tutor-head{padding:15px;display:flex;gap:9px;align-items:center;border-bottom:1px solid var(--line)}.tutor-head h3{margin:0}.spark{color:var(--blue);background:var(--soft);padding:4px 8px;border-radius:7px}#thread{max-height:45vh;min-height:115px;overflow:auto;padding:13px;font-size:13px}.turn{overflow-wrap:anywhere;border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:12px}.turn p{white-space:pre-wrap;margin:3px 0 9px}.turn small{font:700 10px var(--mono)}.turn ul{padding-left:18px}.follow{background:var(--soft);padding:9px;border-radius:6px}.tutor-compose{padding:13px;border-top:1px solid var(--line)}.tutor-compose textarea{min-height:75px}.tutor-compose button{font-size:12px}.tutor-compose p{margin:0;font-size:12px}.map{padding:18px;margin-bottom:14px}.map-row{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr) auto minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:7px}.map-row button{min-height:60px}.map-link{text-align:center;color:var(--blue)}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:15px}.metrics div{background:white;border:1px solid var(--line);border-radius:8px;padding:14px;color:var(--muted)}.metrics b{display:block;font-size:24px;color:var(--ink)}.review-row{padding:10px 0;border-top:1px solid var(--line)}.review-row p{margin:5px 0 0;color:var(--muted)}.pill{background:var(--soft);padding:2px 8px;border-radius:20px;margin-left:8px;font-size:12px}.explorer{display:grid;grid-template-columns:minmax(0,40%) minmax(0,1fr);border:1px solid var(--line);border-radius:8px;overflow:hidden}#files{display:grid;align-content:start;background:#f4f6fa;padding:6px}#files button{font:11px var(--mono);overflow-wrap:anywhere;text-align:left;border:0;background:transparent;padding:8px}#files button[aria-pressed=true]{background:#e4ebff}.source{padding:10px;font-size:12px}.source pre{white-space:pre-wrap;overflow-wrap:anywhere}.preview label{display:block;font-weight:600}.preview input{width:min(100%,230px);margin:4px 0 10px}.agent{display:inline-block;background:white;border:1px solid var(--line);border-radius:5px;margin:0 4px 4px 0;padding:4px 7px}.highlight{outline:2px solid #7b90e0;outline-offset:2px}.exercise{margin-top:17px}.code{font:13px/1.6 var(--mono);min-height:154px;background:#152035;color:#e7eeff;tab-size:2}#test-output p{margin:3px 0}.end{align-items:center}footer{border-top:1px solid var(--line);padding:15px clamp(18px,4vw,55px)}footer span{padding:0 6px}#toast:not(:empty){position:fixed;bottom:14px;right:14px;max-width:min(420px,90vw);background:#192741;color:white;padding:11px 16px;border-radius:8px;z-index:4}
+@media(max-width:1000px){.shell{grid-template-columns:183px minmax(0,1fr)}main{padding-inline:20px}.lesson-layout{grid-template-columns:minmax(0,1fr)}.tutor{position:static}.local{display:none}}
+@media(max-width:650px){.shell{display:block}#nav{height:auto;position:static;padding:10px;border-right:0;border-bottom:1px solid var(--line)}.brand{padding:0 0 6px}nav{display:flex;gap:4px;flex-wrap:wrap}.navgroup{display:none}nav a{font-size:12px;padding:5px}.nav-icon{display:none}.side-foot{padding:4px 0}#top{height:39px}main{padding:20px 12px}.hero{grid-template-columns:1fr}.hero-art{display:none}.day-grid{grid-template-columns:1fr}.progress-bar{gap:9px;padding:10px}.section-head{align-items:start}.map-row{grid-template-columns:1fr 1fr}.map-row span{display:none}.metrics{gap:5px}.metrics div{padding:7px;font-size:12px}.metrics b{font-size:18px}}
+.git-lab{border:1px solid var(--line);border-radius:8px;padding:13px;margin:14px 0}.git-lab pre{padding:10px;background:#f2f5fd;overflow:auto;font-size:12px}.git-lab #conflict:not(:empty){margin-top:10px}
+.flow-board{margin:16px 0;padding:15px;border:1px solid #cfd8f0;border-radius:10px;background-color:#f3f6ff;background-image:radial-gradient(#ccd5ef 1px,transparent 1px);background-size:14px 14px}
+.flow-caption{display:flex;justify-content:space-between;gap:8px;font:700 10px/1.4 var(--mono);letter-spacing:.1em;color:var(--blue)}
+.outcomes{display:flex;flex-wrap:wrap;gap:6px;margin-top:11px}.outcomes button{font:650 11px var(--mono);padding:6px 8px}.outcomes button[data-outcome=denied][aria-pressed=true]{background:#fff1e8;border-color:#c78766;color:#843815}
+.flow-board .flow{gap:16px;margin:14px 0}.flow-board .flow button{position:relative;min-width:62px;min-height:70px;flex:1;display:grid;justify-items:center;align-content:center;gap:7px;padding:6px 5px;font:650 11px/1.2 system-ui,sans-serif}.flow-board .flow button svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}.flow-board .flow button:not(:last-child)::after{position:absolute;right:-15px;top:calc(50% - 7px);content:'→';font:700 12px var(--mono)}.flow-board .flow button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:white}.flow-board[data-outcome=denied] .flow button[aria-pressed=true]{background:#843815;border-color:#843815}.flow-board .flow button.blocked:not([aria-pressed=true]){border-style:dashed;color:#713e2d;background:#fcf4ed}.flow-board #flow-text{margin:0;background:#fff;padding:10px 12px;border-left:3px solid var(--blue);border-radius:4px;min-height:52px}.flow-board[data-outcome=denied] #flow-text{border-color:#a65131}
+
+.audio-briefing{margin-bottom:15px;padding:16px 19px;background:#eef2ff;border:1px solid #d7def5;border-radius:10px}
+.audio-heading{display:flex;align-items:flex-start;gap:11px}
+.audio-heading>span{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:8px;background:white;color:var(--blue);font-size:20px}
+.audio-heading h2{margin:0 0 4px;font-size:18px}
+.audio-heading p{margin:0;color:var(--muted);font-size:13px}
+.audio-briefing label{display:inline-flex;align-items:center;gap:6px;color:var(--muted);font-size:13px}
+.audio-briefing select{font:inherit;color:var(--ink);background:white;border:1px solid var(--line);border-radius:6px;padding:5px}
+#audio-status{margin:0;color:var(--muted);font-size:13px}
+.audio-briefing details{margin-top:9px}
+.lesson-sidebar{min-width:0}
+.lesson-notes textarea{min-height:clamp(360px,58vh,650px);line-height:1.65}
+.workflow-concepts{margin-top:22px}
+.workflow-concepts h3{margin-bottom:5px}
+.review-cards{display:grid;gap:9px}
+.review-card{border:1px solid var(--line);border-radius:9px;margin:0;padding:0;background:#f7f8fc}
+.review-card[open]{background:var(--soft);border-color:#a8b6e2}
+.review-card summary{list-style:none;display:grid;grid-template-columns:auto 1fr auto;align-items:start;gap:10px;padding:12px;color:var(--ink)}
+.review-card summary::-webkit-details-marker{display:none}
+.card-number,.flip-label{font:650 10px/1.6 var(--mono);color:var(--blue)}
+.flip-label::before{content:'Flip ↻'}
+.review-card[open] .flip-label::before{content:'Hide ↺'}
+.review-card p{margin:0;padding:0 12px 12px 37px}
+.podcast-import{flex-wrap:wrap;margin-top:10px}
+.podcast-import input{max-width:100%;font-size:12px;padding:5px}
+#podcast-player{width:100%;margin-top:12px}
+.foundation-panel{margin:16px 0 20px;padding:15px 18px;border:1px solid var(--line);border-radius:9px;background:#f6f8fc}
+.foundation-panel h3{margin:0 0 4px}
+.foundation-panel pre{padding:12px;overflow:auto;background:white;border:1px solid var(--line);border-radius:6px;font-size:12px}
+.foundation-panel details p{margin-bottom:0}
+
+/* Knowledge atlas and the shared learning shell. */
+:root{--paper:#fffdfb;--ink:#171717;--muted:#62605e;--line:#dcd6d4;--blue:#ab087e;--soft:#fff0fa;--pink:#ff18df}
+body{font-family:Arial,Helvetica,sans-serif}
+.shell{display:block}
+#nav{position:relative;top:auto;height:auto;max-width:1600px;margin:auto;padding:18px 40px;flex-direction:row;align-items:center;justify-content:space-between;border-right:0;border-bottom:1px solid var(--line);background:var(--paper);gap:20px}
+#nav .atlas-brand{font-size:25px;letter-spacing:-1px;font-weight:750;color:var(--ink);text-decoration:none}
+#nav nav{display:flex;gap:22px;align-items:center}
+#nav nav a{font-weight:400;color:var(--ink);border-radius:0;padding:5px 0;font-size:15px}
+#nav nav a[aria-current=page]{border-bottom:1px solid var(--ink)}
+#top{background:var(--paper);max-width:1500px;margin:auto;border:0;height:48px}
+#top[hidden]{display:none}
+main{max-width:1500px}
+.atlas-home main{max-width:1600px;padding:30px 40px 50px}
+.atlas-intro{display:flex;align-items:start;justify-content:space-between;gap:20px}
+.atlas-intro h1{font-size:clamp(30px,3vw,43px);letter-spacing:-.055em;margin:0 0 8px}
+.atlas-intro p{font-size:17px;margin:0}
+.atlas-intro>a{color:var(--muted);font-size:13px;text-decoration:none;padding-top:9px}
+.atlas-stage{display:grid;grid-template-columns:minmax(0,68%) minmax(0,32%);align-items:center;margin:0 -20px}
+.atlas-art{min-width:0}
+.atlas-graphic{display:block;width:100%;height:auto;overflow:visible}
+.atlas-layer{cursor:pointer;outline:none;-webkit-tap-highlight-color:transparent;transition:transform 420ms cubic-bezier(.22,.8,.3,1)}
+.atlas-layer:focus,.atlas-layer:focus-visible{outline:none}
+.atlas-layer text{user-select:none}
+.atlas-layer:focus-visible text{fill:#ab087e;text-decoration:underline}
+.atlas-detail{padding:15px 10px 15px 32px;margin:25px 0;border-left:1px solid #aaa;min-width:0}
+.atlas-detail h2{font-size:clamp(26px,2.5vw,40px);letter-spacing:-.05em;margin:0 0 10px}
+.atlas-subtitle{font-size:18px;margin-bottom:22px}
+.atlas-topics button{border:0;border-bottom:1px solid var(--line);border-radius:0;background:none;display:flex;justify-content:space-between;gap:10px;width:100%;padding:17px 0;text-align:left;font-weight:400;font-size:19px}
+.atlas-hint{font-size:13px;color:var(--muted);margin:25px 0 0;max-width:32ch}
+.atlas-lessons a{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center;color:var(--ink);text-decoration:none;padding:13px 0;border-bottom:1px solid var(--line)}
+.atlas-lessons a:hover strong{text-decoration:underline}
+.atlas-lessons strong{font-size:16px;font-weight:500;display:block}
+.atlas-lessons small{font-size:11px;color:var(--muted);display:block;margin-top:4px}
+.atlas-lesson-status{font-size:13px;color:#925076}
+.atlas-back{padding:6px 0;border:0;border-bottom:1px solid var(--ink);border-radius:0;background:none;font-size:13px;font-weight:400;margin-top:22px}
+.atlas-practice{border-top:1px solid #a9a6a2;padding:20px 0 0}
+.atlas-practice h2{font-size:24px;margin:0}
+.atlas-practice .section-head a{font-size:14px;color:var(--ink)}
+.atlas-practice>p{color:var(--muted);font-size:14px;max-width:80ch}
+.practice-links{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:24px 0}
+.practice-links>a{display:grid;grid-template-columns:auto 1fr auto;gap:12px;color:var(--ink);padding:18px 0;border-top:1px solid var(--line);text-decoration:none;align-items:center}
+.practice-links strong{font-size:15px;font-weight:500}
+.practice-links small{font-size:12px;color:var(--muted)}
+.practice-project{font-size:14px;color:var(--ink)}
+.audio-briefing{background:#fff0fa;border-color:#eccfe2}
+footer{max-width:1520px;margin:auto}
+@media(max-width:850px){#nav{padding:16px 20px}#nav nav{gap:14px}.atlas-home main{padding:24px 20px}.atlas-stage{grid-template-columns:62% 38%;margin:0 -10px}.atlas-detail{padding-left:20px}.atlas-lessons strong{font-size:14px}.atlas-detail h2{font-size:27px}.practice-links{grid-template-columns:1fr;gap:0}}
+@media(max-width:600px){#nav{align-items:start;gap:10px;flex-wrap:wrap}#nav nav{gap:18px;flex-wrap:wrap}#nav nav a{font-size:13px}.atlas-intro{display:block}.atlas-intro>a{display:inline-block;margin-top:9px}.atlas-stage{display:block;margin:0}.atlas-detail{margin:0 0 30px;border-left:0;border-top:1px solid var(--line);padding:22px 0}.atlas-art{margin:0 -10px}.atlas-detail h2{font-size:30px}.atlas-lessons strong{font-size:17px}.atlas-graphic{overflow:hidden}#top{padding:10px 20px;height:auto;gap:15px}#top span{font-size:11px}}
+@media(prefers-reduced-motion:reduce){.atlas-layer{transition:none}}
+
+/* Merry Little Wins — a quiet editorial learning tree. */
+:root{--paper:#fffdf7;--ink:#141c18;--muted:#62695e;--line:#d9d8cc;--blue:#0b5a40;--soft:#edf5eb;--display:Georgia,'Times New Roman',serif}
+#nav .atlas-brand{font-family:var(--display);font-size:29px;letter-spacing:-1.4px;font-weight:400;line-height:1}
+#nav .atlas-brand small{display:block;font:10px/1.2 Arial,Helvetica,sans-serif;letter-spacing:.13em;margin-top:8px;color:var(--muted)}
+.atlas-home main{padding-top:26px}
+.merry-intro{max-width:1500px;margin:auto}
+.merry-eyebrow{font:600 10px/1.5 Arial,Helvetica,sans-serif;letter-spacing:.17em;color:var(--blue);text-transform:uppercase;margin:0 0 12px}
+.merry-intro h1{font-family:var(--display);font-weight:400;font-size:clamp(42px,6.5vw,91px);line-height:.98;letter-spacing:-.065em;margin:0 0 16px}
+.merry-intro>p:last-child{font-size:clamp(15px,1.5vw,22px);margin-bottom:0}
+.tree-workspace{display:grid;grid-template-columns:minmax(0,1fr);align-items:start;gap:35px;max-width:1450px;margin:12px auto 0}
+.tree-workspace.reading{grid-template-columns:minmax(0,55%) minmax(0,45%);gap:0}
+.tree-canvas{position:relative;width:min(100%,850px);margin:auto;min-width:0}
+.learning-tree{width:100%;height:auto;display:block;overflow:visible;max-height:830px}
+.tree-branch{cursor:pointer;outline:none;transition:transform 650ms cubic-bezier(.2,.85,.25,1)}
+.tree-branch:focus,.tree-branch:focus-visible{outline:none}
+.tree-branch:focus-visible .brush-leaves{filter:brightness(1.3)}
+.tree-branch .brush-leaves{transform-origin:0 65px;transition:transform 350ms ease,filter 250ms ease}
+.tree-branch:hover .brush-leaves{transform:rotate(2.3deg)}
+.tree-branch[aria-pressed=true] .brush-leaves{filter:drop-shadow(0 0 1px #e84b2a)}
+.tree-branch[aria-pressed=true] path{stroke:#c66d28;stroke-width:.5}
+.tree-ghost{opacity:.13;pointer-events:none;transition:opacity .5s ease}
+.tree-ghost path{fill:#66786d}
+.tree-star path{fill:transparent;stroke:#eab249;stroke-width:2.4;stroke-linejoin:round;transition:fill .6s ease}
+.tree-star.lit path{fill:#f6c348}
+.practice-lamp{fill:var(--paper);stroke:#e74d2c;stroke-width:2;transition:fill .4s}
+.practice-lamp.lit{fill:#f2ba40;stroke:#b77b24}
+.tree-group-labels{position:absolute;left:0;top:18%;width:24%;display:grid;gap:clamp(35px,6vw,98px)}
+.tree-group-labels button{background:transparent;border:0;border-radius:0;padding:5px 0;text-align:left;max-width:170px;font-family:var(--display);font-size:clamp(15px,1.6vw,23px);line-height:1.15;font-weight:400;color:var(--ink)}
+.tree-group-labels span{display:block;font:10px/1.3 Arial,sans-serif;color:var(--muted);margin-bottom:5px}
+.tree-group-labels button:hover{background:none;text-decoration:underline;color:var(--blue)}
+.tree-invitation{text-align:center;font-size:12px;color:var(--muted);margin-top:-10px}
+.tree-reader{border-left:1px solid #bdc3b9;padding:20px 0 25px 34px;margin:30px 0;min-width:0}
+.tree-reader[hidden]{display:none}
+.tree-reader-top{display:flex;align-items:start;justify-content:space-between;gap:10px}
+.reader-close{background:none;border:0;padding:0 6px;border-radius:0;line-height:1;font:28px var(--display)}
+.tree-reader h2{font:400 clamp(28px,3.6vw,49px)/1.03 var(--display);letter-spacing:-.06em;margin:0 0 17px}
+.reader-goal{font-size:14px;line-height:1.65;color:#414a40;margin-bottom:22px}
+.tree-reader .audio-briefing{border:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:15px 0;margin-bottom:24px;background:none;border-radius:0}
+.tree-reader .audio-heading>span{background:transparent;color:var(--blue);border-radius:50%;border:1px solid #adc3b5;width:30px;height:30px}
+.tree-reader .audio-heading h2{font:500 16px Arial,sans-serif;letter-spacing:0;margin:0 0 5px}
+.tree-reader .audio-heading p{font-size:11px}
+.tree-reader .podcast-import{font-size:11px;margin-top:10px;display:block}
+.tree-reader input[type=file]{font-size:11px;width:100%;max-width:100%;margin-top:5px}
+.tree-reader audio{width:100%;height:38px;margin-top:12px}
+.reader-section-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:0 0 16px}
+.reader-section-head h3{font:400 25px var(--display);letter-spacing:-.04em;margin:0}
+.reader-section-head a{font-size:10px;white-space:nowrap}
+.reader-content{max-height:48vh;min-height:160px;overflow:auto;overscroll-behavior:contain;padding-right:12px;font-size:14px;line-height:1.75;scrollbar-width:thin}
+.learning-text{white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px;line-height:1.85}
+.reader-content h4{font-size:14px;font-weight:650;margin:22px 0 8px}
+.reader-content details{border-top:1px solid var(--line);padding:12px 0;margin-top:12px}
+.reader-content summary{cursor:pointer;font-size:13px}
+.reader-content textarea{display:block;width:100%;min-height:240px;max-width:100%;margin:10px 0;background:var(--paper);border:1px solid #b9c7bd;border-radius:3px;padding:10px;font-size:13px}
+.reader-content button{font-size:12px}
+.learning-save-status{font-size:12px;margin-left:12px;color:var(--blue)}
+.reader-check{border-top:1px solid var(--line);margin-top:20px;padding:14px 0;font-size:13px}
+.reader-check summary{cursor:pointer}
+.reader-check p{margin:10px 0}
+.reader-completion{border-top:1px solid var(--line);padding-top:17px}
+.complete-branch{background:var(--blue);border-color:var(--blue);color:#fffdf7;font-family:var(--display);font-size:22px;letter-spacing:-.04em;font-weight:400;border-radius:2px;padding:10px 22px}
+.complete-branch:hover:not(:disabled){background:#174b37;color:white;border-color:#174b37}
+.complete-branch:disabled{background:transparent;color:var(--blue);opacity:1;border-color:#c3cfc4}
+.completion-help{font-size:11px;color:var(--muted);margin:9px 0 0}
+.tree-progress{border-top:1px solid #aaa99c;border-bottom:1px solid var(--line);padding:17px 0;display:flex;align-items:center;gap:32px;font-size:14px;flex-wrap:wrap}
+.tree-progress b{font-weight:500}
+.tree-progress>a{margin-left:auto;font-size:12px}
+.tiny-lamp{display:inline-block;border:1px solid #e44c2d;width:10px;height:10px;border-radius:50%;margin-right:8px}
+.tree-gifts{padding:25px 0 10px}
+.gift-row{display:flex;gap:50px;flex-wrap:wrap}
+.learning-gift{border:0;padding:0;display:flex;align-items:center;gap:12px;background:none;border-radius:0;text-align:left;font-weight:400;font-family:var(--display);font-size:17px;color:var(--ink)}
+.learning-gift svg{width:65px;height:55px;transition:transform .3s}
+.learning-gift:hover:not(:disabled){background:none;color:var(--blue)}
+.learning-gift:hover svg{transform:rotate(-3deg) translateY(-3px)}
+.gift-result{padding:16px 0;border-top:1px solid var(--line);margin-top:20px;font-size:13px}
+.gift-result h3{font:25px var(--display)}
+.gift-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.gift-links a,.gift-links button{font:13px Arial,sans-serif;padding:8px;border:1px solid var(--line);color:var(--blue);border-radius:0;background:none}
+.atlas-practice{margin-top:20px;padding-top:23px}
+.atlas-practice h2{font:400 30px var(--display);letter-spacing:-.05em}
+.integrated-learning{margin:20px 0}
+.integrated-learning h3{font-family:var(--display);font-size:24px;font-weight:400}
+.audio-briefing{background:#f1f6ed;border-color:#d5dfd0}
+@keyframes branch-settle{0%{opacity:.5}100%{opacity:1}}
+.just-placed .brush-leaves{animation:branch-settle .7s ease}
+@media(min-width:1200px){.tree-workspace.reading .tree-canvas{position:sticky;top:15px}.tree-reader{min-height:690px}}
+@media(max-width:900px){.tree-workspace.reading{grid-template-columns:52% 48%}.tree-reader{padding-left:22px}.tree-group-labels{width:26%}.reader-section-head{display:block}.reader-section-head a{display:inline-block;margin-top:6px}.reader-goal{font-size:13px}.gift-row{gap:20px}.reader-content{max-height:50vh}.learning-gift{font-size:15px}}
+@media(max-width:650px){#nav .atlas-brand{font-size:25px}.merry-intro h1{font-size:48px}.tree-workspace.reading{display:block}.tree-workspace.reading .tree-canvas{max-width:500px}.tree-reader{border-left:0;border-top:1px solid var(--line);padding:25px 0;margin-top:0}.tree-group-labels button{font-size:16px}.tree-group-labels{gap:48px}.reader-content{max-height:none}.tree-progress{gap:13px;font-size:12px}.tree-progress>a{margin-left:0}.gift-row{display:grid;gap:15px}.learning-gift svg{width:45px;height:42px}}
+@media(prefers-reduced-motion:reduce){.tree-branch,.tree-branch .brush-leaves,.learning-gift svg{transition:none}.just-placed .brush-leaves{animation:none}.tree-branch:hover .brush-leaves{transform:none}}
+.tree-canvas{margin:0 auto}
+@media(max-width:900px){.tree-workspace.reading{display:block}.tree-workspace.reading .tree-canvas{max-width:620px}.tree-reader{border-left:0;border-top:1px solid var(--line);padding:24px 0;margin-top:0}.reader-content{max-height:none}.reader-section-head{display:flex}.reader-goal{font-size:14px}}
+@keyframes listening-breeze{0%,100%{transform:rotate(-.5deg)}50%{transform:rotate(1deg)}}
+.tree-branch.listening .brush-leaves{animation:listening-breeze 3s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.tree-branch.listening .brush-leaves{animation:none}}
+
+/* Rotatable brush tree, linked batches, and a staged reading transition. */
+.tree-workspace{grid-template-columns:minmax(0,1fr) minmax(0,0fr);gap:0;transition:grid-template-columns 650ms cubic-bezier(.2,.75,.25,1)}
+.tree-workspace.reading{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}
+.tree-canvas{width:100%;max-width:850px;align-self:start;transition:transform 650ms cubic-bezier(.2,.75,.25,1)}
+.rotatable-tree{cursor:grab;touch-action:pan-y;user-select:none;max-height:760px;outline:none}
+.rotatable-tree.dragging{cursor:grabbing}
+.rotatable-tree:focus-visible+.tree-group-labels{color:var(--blue)}
+.rotatable-tree .tree-branch{transition:none}
+.tree-branch .brush-leaves{transform-box:fill-box;transform-origin:50% 12%}
+.tree-branch:hover .brush-leaves{transform:rotate(1deg)}
+.tree-leaders path{fill:none;stroke:#92998e;stroke-width:1;stroke-dasharray:4 5;transition:stroke .3s}
+.tree-leaders path.active{stroke:#d87948;stroke-width:1.5}
+.tree-leaders circle{fill:#677e6d}
+.tree-group-labels{position:absolute;inset:0;display:block;width:100%;pointer-events:none}
+.tree-group-labels button{position:absolute;left:0;pointer-events:auto;width:21%;max-width:170px;font-size:clamp(14px,1.55vw,22px);background:var(--paper);padding:2px 5px 2px 0}
+.tree-group-labels button.active{color:#a24828}
+.tree-group-labels button:hover{background:var(--paper)}
+.tree-rotation{display:flex;justify-content:center;align-items:center;gap:12px;margin:0 0 18px;color:var(--muted);font-size:11px;flex-wrap:wrap}
+.tree-rotation button{font-size:18px;padding:3px 8px;border:0;border-radius:0;background:transparent;font-weight:400}
+.tree-rotation [data-reset-view]{font-size:11px;text-decoration:underline}
+.tree-rotation button:focus-visible{outline:1px dashed var(--blue)}
+.tree-star>path{fill:#ffe3a1;stroke:#e3a63f;stroke-width:1.2;stroke-linejoin:round}
+.tree-star.lit>path{fill:#ffc845;stroke:#ce8a19}
+.tree-star .star-pigment{fill:none;stroke:#d99931;stroke-width:1;opacity:.28}
+.tree-reader{opacity:0;visibility:hidden;transform:translateX(24px);pointer-events:none;overflow:hidden;padding:0;margin:25px 0;border-left:1px solid transparent;transition:opacity 300ms ease,transform 450ms cubic-bezier(.2,.75,.25,1),padding 650ms,border-color 400ms,visibility 650ms}
+.tree-workspace.reading .tree-reader{opacity:1;visibility:visible;transform:translateX(0);pointer-events:auto;padding:20px 0 25px 34px;border-color:#bdc3b9;transition-delay:160ms,100ms,0ms,100ms,0ms}
+@media(min-width:1200px){.tree-workspace.reading .tree-canvas{top:15px}}
+@media(max-width:900px){
+ .tree-workspace,.tree-workspace.reading{display:block}
+ .tree-workspace.reading .tree-canvas{max-width:850px;transform:scale(.9);transform-origin:50% 0}
+ .tree-reader{max-height:0;margin:0;transform:translateY(22px);border:0;transition:max-height 650ms ease,opacity 350ms ease,transform 450ms ease,padding 650ms,visibility 650ms}
+ .tree-workspace.reading .tree-reader{max-height:3000px;transform:translateY(0);padding:24px 0;border-top:1px solid var(--line);transition-delay:0ms,160ms,100ms,0ms,0ms}
+ .tree-group-labels button{font-size:16px}
+}
+@media(max-width:500px){.tree-group-labels button{font-size:13px;width:22%}.tree-group-labels span{font-size:9px}.tree-rotation{gap:7px}.tree-workspace.reading .tree-canvas{transform:scale(.86)}}
+@media(prefers-reduced-motion:reduce){.tree-workspace,.tree-canvas,.tree-reader,.tree-workspace.reading .tree-reader{transition:none}.tree-branch .brush-leaves{transition:none}}
+/* Painted festive details share the branches' soft, dry edges. */
+.tree-star>path{fill:#ffd17d;stroke:#efa93b;stroke-width:1.7;stroke-linejoin:round}
+.tree-star.lit>path{fill:#ffc252;stroke:#e7a334}
+.tree-star .star-pigment{stroke:#efa435;stroke-width:.8;stroke-linecap:round;opacity:.15}
+.brush-bauble{fill:#ed4b24;stroke:#ed4b24;stroke-width:.4}
+.practice-lamp{fill:#ed4b24;stroke:#ed4b24;stroke-width:.4}
+.practice-lamp.lit{fill:#ed4b24;stroke:#f4bd45;stroke-width:3}
+.tree-rotation [data-auto-rotate]{font-size:11px;text-decoration:underline}
+
+/* A single, quiet entry into the learning tree. */
+#nav{display:none}
+.atlas-home main{padding-top:clamp(64px,7vw,112px)}
+
+.tree-reader,.tree-workspace.reading .tree-reader{border:0}
+
+/* Blue Christmas colour study: warm porcelain against winter blue. */
+.atlas-home{--paper:#5487b6;--ink:#fff8e9;--muted:#e4edf0;--line:#9eb9cc;--blue:#fff3d6;--soft:#497aa7;background:#5487b6;color:var(--ink)}
+.atlas-home .merry-intro{text-align:center}
+.atlas-home .merry-intro h1{font-family:'Snell Roundhand','Apple Chancery','Brush Script MT',cursive;font-size:clamp(54px,7.5vw,108px);font-weight:600;font-style:italic;letter-spacing:-.045em;line-height:1.2}
+.atlas-home .merry-intro>p:last-child{color:#fff8e9;letter-spacing:.025em}
+.atlas-home .tree-group-labels button{background:transparent;color:#fff8e9}
+.atlas-home .tree-group-labels button.active{color:#ffe099}
+.atlas-home .tree-leaders path{stroke:#e5edf0}.atlas-home .tree-leaders circle{fill:#e5edf0}
+.atlas-home .tree-reader{color:#fff8e9}.atlas-home .reader-goal{color:#edf3f4}
+.atlas-home .learning-text,.atlas-home .reader-content{color:#fff8e9}
+.atlas-home .tree-rotation button{color:#fff8e9}
+.atlas-home footer{color:#e4edf0}
+
+/* Painted winter sky, with a quiet horizon and fine paper grain. */
+.atlas-home{background:linear-gradient(180deg,#82aacb 0%,#709bc0 63%,#3c6b98 63%,#2e557e 100%);background-attachment:fixed}
+.atlas-home::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.24;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23fff' filter='url(%23n)' opacity='.65' d='M0 0h180v180H0z'/%3E%3C/svg%3E");mix-blend-mode:soft-light}
+.atlas-home .shell{position:relative;z-index:1}
+.atlas-home .merry-intro h1{font-family:'SignPainter','Brush Script MT','Apple Chancery',cursive;font-style:normal;font-weight:400;font-size:clamp(62px,8.8vw,122px);letter-spacing:-.025em;filter:url(#letter-brush);transform:rotate(-2deg);color:#fff3d4}
+.ink-filter-defs{position:absolute;pointer-events:none}
+.winter-snow{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:3}
+.winter-snow i{position:absolute;left:var(--x);top:-12px;width:var(--size);height:var(--size);background:#fff9e8;border-radius:50%;opacity:var(--opacity);animation:winter-fall var(--duration) var(--delay) linear infinite}
+@keyframes winter-fall{0%{transform:translate3d(0,-15px,0)}50%{transform:translate3d(var(--drift),50vh,0)}100%{transform:translate3d(0,105vh,0)}}
+@media(prefers-reduced-motion:reduce){.winter-snow i{animation:none;top:calc(var(--x)*.8)}.atlas-home .merry-intro h1{transform:none}}
+
+/* Softer, pigment-rich blue with overlapping colour washes. */
+.atlas-home{background:radial-gradient(ellipse at 18% 20%,#83add0a0,transparent 65%),linear-gradient(178deg,#6f9fc6 0%,#6394bf 45%,#5b8bb7 58%,#4779a7 70%,#3e6d9c 100%);background-attachment:fixed}
+.atlas-home::before{opacity:.62;mix-blend-mode:multiply;background-size:150px 150px}
+.atlas-home::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.23;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.32' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Cpath d='M0 0h220v220H0z' fill='white' filter='url(%23g)'/%3E%3C/svg%3E");mix-blend-mode:overlay}
+.atlas-home .merry-intro h1{font-family:'Brush Script MT','SignPainter',cursive;transform:rotate(-3deg) skewX(-5deg);letter-spacing:-.035em;text-shadow:.5px .6px 0 #fff3d480}
+
+/* Return to the editorial serif title; visible paper speckling. */
+.atlas-home .merry-intro h1{font-family:var(--display);font-style:normal;font-weight:400;font-size:clamp(42px,6.5vw,91px);letter-spacing:-.065em;transform:none;filter:none;text-shadow:none;line-height:1.04}
+.atlas-home::before{opacity:.44;mix-blend-mode:multiply;background-size:115px 115px;z-index:2}
+.atlas-home::after{opacity:.32;mix-blend-mode:screen;z-index:2;background-size:170px 170px}
+
+@font-face{font-family:Cormorant;src:url('/cormorant.ttf') format('truetype');font-style:normal;font-weight:300 700;font-display:swap}
+.atlas-home .merry-intro h1{font-family:Cormorant,Georgia,serif;font-weight:500;letter-spacing:-.045em}
+.atlas-home::before{background-image:url('/paper-grain.png');background-size:256px 256px;opacity:.55;mix-blend-mode:normal}
+.atlas-home::after{display:none}
+
+/* Grain belongs to the sky, beneath every piece of foreground content. */
+.atlas-home{isolation:isolate}
+.atlas-home::before{z-index:-1}
+.atlas-home .shell{position:relative;z-index:0}
+
+/* Deeper winter blue gives the cream lettering and tree more contrast. */
+.atlas-home{background:radial-gradient(ellipse at 18% 20%,#6896bc60,transparent 65%),linear-gradient(178deg,#477ba8 0%,#3d6f9d 45%,#35638f 58%,#29527c 70%,#214569 100%);background-attachment:fixed}
+
+/* Let the lesson take the stage; restore the title with the tree overview. */
+.atlas-home .merry-intro{max-height:260px;opacity:1;overflow:hidden;transform:translateY(0);padding-block:8px;transition:opacity 400ms ease,transform 650ms cubic-bezier(.2,.75,.25,1),max-height 650ms cubic-bezier(.2,.75,.25,1),padding 650ms}
+.atlas-home main{transition:padding-top 650ms cubic-bezier(.2,.75,.25,1)}
+.atlas-home main:has(.tree-workspace.reading){padding-top:clamp(64px,10dvh,120px);padding-bottom:clamp(64px,10dvh,120px)}
+.atlas-home main:has(.tree-workspace.reading) .merry-intro{max-height:0;opacity:0;transform:translateY(-55px);padding-block:0;pointer-events:none}
+@media(prefers-reduced-motion:reduce){.atlas-home .merry-intro,.atlas-home main{transition:none}}
+
+@font-face{font-family:Cormorant;src:url('/cormorant-italic.ttf') format('truetype');font-style:italic;font-weight:300 700;font-display:swap}
+.atlas-home .merry-intro h1{font-style:italic}
+
+/* Give reading more room while keeping the tree as a compact companion. */
+@media(min-width:901px){.tree-workspace.reading{grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr)}.tree-workspace.reading .tree-reader{padding-left:40px}.tree-workspace.reading .tree-group-labels button{font-size:clamp(13px,1.15vw,17px)}.tree-workspace.reading .reader-content{max-width:none}}
+/* A focused listen, read, reflect journey. */
+.reader-goal{max-width:65ch;font-size:clamp(15px,1.2vw,18px);line-height:1.45}
+.audio-briefing{padding:22px 24px;border:1px solid #ffffff35;border-radius:18px;background:#163c6070;margin:24px 0}
+.audio-briefing audio{width:100%;display:block;margin-top:16px;accent-color:#f3d99a}
+.audio-briefing audio[hidden]{display:none}
+.audio-heading>span{color:#ffe1a0;background:#ffffff15}
+.audio-briefing #audio-description{font-size:13px}
+.lesson-paper{background:#fff9ed;color:#243e4c;border-radius:18px;padding:clamp(22px,3vw,40px);margin:26px 0;line-height:1.8}
+.lesson-paper h3,.lesson-paper h4{color:#18364b}.atlas-home .lesson-paper .learning-text{color:#243e4c;line-height:1.85;font-size:16px;white-space:pre-wrap}
+.lesson-paper h4{margin-top:28px}.lesson-paper p{color:#243e4c}
+.lesson-diagram{background:white;border-radius:12px;padding:20px;margin:22px 0 30px;color:#23475b}
+.lesson-diagram figcaption{font-size:11px;text-transform:uppercase;letter-spacing:.12em;margin-bottom:14px;color:#627880}
+.lesson-diagram ol{display:flex;gap:10px;align-items:stretch;flex-wrap:wrap;list-style:none;padding:0;margin:0}
+.lesson-diagram li{background:#edf3f5;border-radius:8px;padding:10px 13px;font:14px/1.5 Arial;flex:1;min-width:95px}
+.lesson-diagram li+li:before{content:'→ ';color:#4c7a8b}
+.deeper-button{border:1px solid #9aafb5;background:transparent;color:#244b5c;border-radius:30px;padding:11px 20px;margin-top:12px}
+.reader-completion .ready-check{background:#ffdf9c;border:0;color:#233c4b;border-radius:30px;padding:15px 25px}
+.reader-check{margin:25px 0;padding:24px;border:1px solid #fff8;border-radius:16px}
+.reader-check[hidden]{display:none}.check-options{display:grid;gap:12px}.check-options button{color:#244252;background:#fff9ed;text-align:left;padding:15px;border-radius:10px}.check-feedback{line-height:1.7}
+.deeper-dialog{width:min(1000px,94vw);max-height:90vh;padding:clamp(24px,5vw,70px);background:#fff9ed;color:#234252;border:0;border-radius:20px;line-height:1.85}
+.deeper-dialog::backdrop{background:#102f4be0;backdrop-filter:blur(7px)}.deeper-dialog h2{font:42px/1.1 Cormorant,Georgia,serif;margin-top:25px}.deeper-dialog .merry-eyebrow{color:#42677a}.deeper-close{border:0;background:transparent;color:#42677a;padding-left:0}.deeper-dialog p{font-size:18px}.deeper-dialog h3{margin-top:30px}
+.journey-preview{margin:30px 0;color:#fff9ed;font-size:13px}.journey-preview summary{cursor:pointer}.journey-preview button{margin:8px 8px 0 0;background:transparent;color:#fff9ed;border:1px solid #fff7;border-radius:20px;font-size:12px}
+.reader-goal{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+
+/* Translucent glass surfaces over the painted winter scene. */
+.atlas-home .audio-briefing,.atlas-home .lesson-paper{background:linear-gradient(135deg,#ffffff28,#ffffff0b 55%,#c7e6ff18);border:1px solid #ffffff65;box-shadow:inset 0 1px 0 #ffffff80,inset 1px 0 0 #ffffff35,0 12px 36px #062c4824;backdrop-filter:blur(22px) saturate(145%);-webkit-backdrop-filter:blur(22px) saturate(145%);border-radius:26px;color:#fff9e9}
+.atlas-home .lesson-paper h3,.atlas-home .lesson-paper h4,.atlas-home .lesson-paper p,.atlas-home .lesson-paper .learning-text{color:#fff9e9}
+.atlas-home .lesson-diagram{background:#ffffff10;border:1px solid #ffffff38;box-shadow:inset 0 1px 0 #ffffff35;color:#fff9e9}
+.atlas-home .lesson-diagram figcaption{color:#e3edf5}.atlas-home .lesson-diagram li{background:#ffffff1a;border:1px solid #ffffff2b;color:#fff9e9}.atlas-home .lesson-diagram li+li:before{color:#ffe1a0}
+.atlas-home .deeper-button{color:#fff9e9;border-color:#ffffff65;background:#ffffff12}
+.atlas-home audio::-webkit-media-controls-panel{background:transparent}
+.atlas-home audio{border-radius:30px;filter:opacity(.86)}
+.tree-rotation [data-restore-progress]{font-size:11px;text-decoration:underline}
+.tree-rotation [hidden]{display:none}
+
+.winter-snow[hidden]{display:none}
+.story-brand{font:13px/1.5 Arial,sans-serif;text-transform:uppercase;letter-spacing:.18em;margin:0 0 18px;color:#fff0c9}
+.atlas-home .merry-intro{max-height:320px}
+/* Keep the podcast heading and controls comfortably inside the glass. */
+.atlas-home .tree-reader .audio-briefing{padding:clamp(22px,2.4vw,34px);box-sizing:border-box}
+.atlas-home .tree-reader .audio-briefing .audio-heading{margin:0;max-width:100%}
+.atlas-home .tree-reader .audio-briefing audio{width:100%;max-width:100%;margin:20px 0 0}
+/* Diagrams sit directly on the reading surface, without nested cards. */
+.atlas-home .lesson-diagram,.deeper-dialog .lesson-diagram{background:none;border:0;box-shadow:none;border-radius:0;padding:12px 0 22px}
+.atlas-home .lesson-diagram ol,.deeper-dialog .lesson-diagram ol{gap:12px;align-items:center}
+.atlas-home .lesson-diagram li,.deeper-dialog .lesson-diagram li{background:none;border:0;border-radius:0;padding:6px 0;flex:1;min-width:100px;line-height:1.6}
+.atlas-home .lesson-diagram li+li:before,.deeper-dialog .lesson-diagram li+li:before{content:'→';display:inline-block;margin-right:12px}
+/* Unboxed transport, with native media semantics behind accessible controls. */
+.atlas-home .tree-reader .audio-briefing{background:none;border:0;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none;border-radius:0;padding:20px 0 28px}
+.minimal-player{padding-top:22px}.minimal-player[hidden]{display:none}
+.player-seek input[type=range]{width:100%;height:4px;padding:0;margin:0;accent-color:#fff4d6;cursor:pointer;border:0;box-shadow:none;background:#ffffff45}
+.player-times{display:flex;justify-content:space-between;font:12px/1.4 Arial,sans-serif;font-variant-numeric:tabular-nums;opacity:.8;margin-top:9px}
+.player-transport{display:flex;align-items:center;justify-content:center;gap:35px;margin-top:12px}
+.player-transport button{position:relative;border:0;background:none;color:#fff7e6;border-radius:50%;font-size:30px;width:48px;height:48px;padding:0;font-weight:400}
+.player-transport [data-audio-play]{font-size:31px;width:62px;height:62px}
+.player-transport button small{position:absolute;font:9px Arial;top:23px;left:18px}.player-transport button:hover{background:#ffffff15!important;color:white!important}
+/* Outlined flow nodes, linked outside their boundaries. */
+.atlas-home .lesson-diagram ol,.deeper-dialog .lesson-diagram ol{gap:30px;align-items:stretch}
+.atlas-home .lesson-diagram li,.deeper-dialog .lesson-diagram li{position:relative;background:transparent;border:1px solid #ffffff80;border-radius:10px;padding:14px 16px;display:flex;align-items:center;min-width:120px;flex:1;line-height:1.6}
+.atlas-home .lesson-diagram li+li:before,.deeper-dialog .lesson-diagram li+li:before{position:absolute;left:-25px;top:50%;transform:translateY(-50%);margin:0;content:'→';font-size:19px}
+.deeper-dialog .lesson-diagram li{border-color:#6d8e9c}.deeper-dialog .lesson-diagram li+li:before{color:#42677a}
+/* Glass housing for the minimal podcast controls. */
+.atlas-home .tree-reader .audio-briefing{padding:clamp(22px,2.4vw,34px);background:linear-gradient(135deg,#ffffff26,#ffffff0a 55%,#c7e6ff18);border:1px solid #ffffff65;border-radius:26px;box-shadow:inset 0 1px 0 #ffffff80,inset 1px 0 0 #ffffff35,0 12px 36px #062c4824;backdrop-filter:blur(22px) saturate(145%);-webkit-backdrop-filter:blur(22px) saturate(145%)}
+/* Let short flows fit; connect only nodes that share a visual row. */
+.atlas-home .lesson-diagram ol,.deeper-dialog .lesson-diagram ol{position:relative;gap:18px 24px}
+.atlas-home .lesson-diagram li,.deeper-dialog .lesson-diagram li{min-width:90px;flex:1 1 90px;padding:12px 10px;font-size:13px;line-height:1.5}
+.atlas-home .lesson-diagram li+li:before,.deeper-dialog .lesson-diagram li+li:before{left:-21px;font-size:17px}
+.atlas-home .lesson-diagram li.flow-row-start:before,.deeper-dialog .lesson-diagram li.flow-row-start:before{display:none}
+/* Clearer glass: let the painted sky remain visible through the surface. */
+.atlas-home .tree-reader .audio-briefing,.atlas-home .lesson-paper{background:linear-gradient(135deg,#ffffff12,#ffffff03 55%,#c7e6ff09);border-color:#ffffff48;backdrop-filter:blur(9px) saturate(120%);-webkit-backdrop-filter:blur(9px) saturate(120%);box-shadow:inset 0 1px 0 #ffffff55,inset 1px 0 0 #ffffff20,0 8px 24px #062c4815}
+/* Near-clear surfaces: preserve visible background grain instead of frosting it away. */
+.atlas-home .tree-reader .audio-briefing,.atlas-home .tree-reader .lesson-paper{background:rgba(255,255,255,.025);backdrop-filter:blur(1.5px);-webkit-backdrop-filter:blur(1.5px);border:1px solid rgba(255,255,255,.3);box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 8px 24px rgba(6,44,72,.05)}
+/* Keep the tree centered in the viewport beside the reading column. */
+@media(min-width:901px){
+ .tree-workspace.reading .tree-canvas{position:sticky;top:50vh;transform:translateY(-50%);align-self:start;max-height:90vh;display:flex;flex-direction:column;justify-content:center}
+ .tree-workspace.reading .learning-tree{max-height:78vh;width:100%;object-fit:contain}
+ .tree-workspace.reading .tree-rotation{margin-bottom:0}
+}
+/* The tree carries progress; gifts and practice are the final reveal. */
+.atlas-home .tree-progress{border:0;justify-content:center;margin:12px auto 30px;padding:0;opacity:.8;font-size:13px}
+.atlas-home .tree-gifts[hidden],.atlas-home .atlas-practice[hidden],.atlas-home footer{display:none}
+.atlas-home .tree-gifts{border:0;margin-top:30px;padding-top:20px}
+.atlas-home .atlas-practice{border:0;text-align:center;padding:30px 0}
+.practice-next{font-size:18px;text-decoration:none;border-bottom:1px solid #fff8;padding-bottom:7px}
+/* A contained lesson workspace, with one dedicated reading scroll area. */
+.lesson-open .tree-progress,.lesson-open .tree-gifts,.lesson-open .atlas-practice{display:none!important}
+@media(min-width:901px){
+ body.atlas-home.lesson-open{overflow:hidden}
+ .atlas-home.lesson-open main{height:100dvh;padding-top:20px;padding-bottom:20px;overflow:hidden}
+ .lesson-open .merry-intro{margin:0}
+ .lesson-open .tree-workspace.reading{height:calc(100dvh - 40px);margin:0 auto;align-items:center}
+ .lesson-open .tree-workspace.reading .tree-canvas{position:relative;top:auto;transform:none;align-self:center;height:calc(100dvh - 60px);max-height:none;justify-content:center}
+ .lesson-open .tree-workspace.reading .learning-tree{max-height:80dvh}
+ .lesson-open .tree-workspace.reading .tree-reader{height:100%;min-height:0;margin:0;padding:8px 0 4px 40px;display:flex;flex-direction:column;overflow:hidden}
+ .lesson-open .tree-reader>h2{font-size:clamp(27px,2.7vw,44px);margin-bottom:10px;flex-shrink:0}
+ .lesson-open .tree-reader-top p{margin-bottom:10px}
+ .lesson-open .reader-goal{margin-bottom:10px;flex-shrink:0}
+ .lesson-open .tree-reader .audio-briefing{padding:16px 22px;margin:10px 0 14px;flex-shrink:0}
+ .lesson-open .audio-heading h2{font-size:17px}.lesson-open .audio-heading>span{display:none}
+ .lesson-open .minimal-player{padding-top:10px}.lesson-open .player-transport{margin-top:2px;gap:25px}.lesson-open .player-transport button{height:36px;width:36px;font-size:24px}.lesson-open .player-transport [data-audio-play]{height:40px;width:40px;font-size:26px}.lesson-open .player-transport button small{left:12px;top:18px}
+ .lesson-open .lesson-paper{display:flex;flex-direction:column;min-height:100px;flex:1 1 30vh;max-height:38dvh;margin:0 0 12px;padding:18px 24px;overflow:hidden}
+ .lesson-open .lesson-paper>h3{margin-bottom:10px;flex-shrink:0}
+ .lesson-scroll{min-height:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;padding-right:12px;flex:1;scrollbar-color:#ffffff70 transparent}
+ .lesson-open .lesson-paper .deeper-button{align-self:flex-start;flex-shrink:0;margin-top:10px;padding:7px 14px;font-size:12px}
+ .lesson-open .reader-completion{flex-shrink:0;margin:0}
+ .lesson-open .completion-help{font-size:12px;margin:6px 0}
+ .lesson-open .reader-check{flex:1 1 150px;min-height:100px;overflow:auto;overscroll-behavior:contain;margin:8px 0 0;padding:16px 20px}
+ .lesson-open .reader-check h3{font-size:18px}.lesson-open .check-options{gap:6px}.lesson-open .check-options button{padding:9px 12px;font-size:13px}
+ .lesson-open .tree-reader:has(.reader-check:not([hidden])) .lesson-paper{flex-basis:15vh;max-height:20dvh}
+ .lesson-open .tree-reader:has(.reader-check:not([hidden])) .reader-completion{display:none}
+}
+@media(max-width:900px){.lesson-scroll{max-height:38dvh;overflow-y:auto;overscroll-behavior:contain;padding-right:8px}}
+.player-transport button svg{display:block;width:29px;height:29px;margin:auto;overflow:visible}
+@media(min-width:901px){
+ .lesson-open .lesson-paper{flex:1 1 48dvh;max-height:52dvh}
+ .lesson-open .tree-reader:has(.reader-check:not([hidden])) .lesson-paper{flex-basis:23dvh;max-height:28dvh}
+ .lesson-open .tree-reader .audio-briefing{padding:14px 22px}
+}
+@media(min-width:901px){.lesson-open .lesson-paper{flex-basis:53dvh;max-height:57dvh}.lesson-open .tree-reader:has(.reader-check:not([hidden])) .lesson-paper{flex-basis:26dvh;max-height:31dvh}}
+.lesson-open .tree-rotation{display:none}
+/* A quiet outlined invitation to the quick check. */
+.atlas-home .reader-completion{border:0;box-shadow:none}
+.atlas-home .reader-completion .ready-check{background:transparent;border:1px solid #ffdf9c;color:#ffdf9c;box-shadow:none}
+.atlas-home .reader-completion .ready-check:hover{background:#ffdf9c12;color:#ffdf9c;border-color:#ffdf9c}
+.reader-completion .completion-help{display:none}
+/* More breathing room around the contained lesson composition. */
+@media(min-width:901px){
+ .atlas-home.lesson-open main{padding:clamp(38px,5dvh,70px) clamp(36px,5vw,90px)}
+ .lesson-open .tree-workspace.reading{height:calc(100dvh - clamp(76px,10dvh,140px));max-width:1320px;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);column-gap:clamp(40px,5vw,88px)}
+ .lesson-open .tree-workspace.reading .tree-reader{padding:8px 0;min-height:0}
+ .lesson-open .tree-workspace.reading .tree-canvas{height:100%;max-height:80dvh}
+ .lesson-open .tree-workspace.reading .learning-tree{max-height:74dvh}
+ .lesson-open .reader-completion{padding-top:10px;padding-bottom:8px}
+}
+/* A more compact lesson scale at the browser's normal zoom. */
+@media(min-width:901px){
+ .lesson-open .tree-workspace.reading{max-width:1220px;column-gap:clamp(36px,4vw,68px)}
+ .lesson-open .tree-reader>h2{font-size:clamp(26px,2.25vw,36px);margin-bottom:8px}
+ .lesson-open .reader-goal{font-size:14px;line-height:1.45}
+ .lesson-open .tree-reader-top .merry-eyebrow{font-size:10px;letter-spacing:.12em}
+ .lesson-open .tree-reader .audio-briefing{padding:12px 18px;margin:8px 0 12px;border-radius:21px}
+ .lesson-open .audio-briefing #audio-description{font-size:12px}
+ .lesson-open .minimal-player{padding-top:7px}.lesson-open .player-times{font-size:10px;margin-top:5px}
+ .lesson-open .player-transport{gap:22px;margin-top:0}.lesson-open .player-transport [data-audio-play]{width:34px;height:34px;font-size:23px}.lesson-open .player-transport button svg{width:25px;height:25px}
+ .lesson-open .lesson-paper{padding:17px 20px;border-radius:21px}
+ .lesson-open .lesson-paper>h3{font-size:17px;margin-bottom:7px}
+ .atlas-home.lesson-open .lesson-paper .learning-text{font-size:14px;line-height:1.8}
+ .lesson-open .lesson-paper p{font-size:14px;line-height:1.75}
+ .lesson-open .lesson-diagram{margin:12px 0 22px;padding:8px 0 14px}
+ .lesson-open .lesson-diagram figcaption{font-size:10px;margin-bottom:10px}
+ .atlas-home.lesson-open .lesson-diagram li{font-size:12px;min-width:78px;padding:10px 8px}
+ .lesson-open .reader-completion .ready-check{font-size:14px;padding:12px 21px}
+ .lesson-open .tree-group-labels button{font-size:14px}
+ .lesson-open .tree-workspace.reading .learning-tree{max-height:68dvh}
+}
+/* Scale the entire reading composition together, rather than isolated text sizes. */
+@media(min-width:901px){
+ .atlas-home.lesson-open .tree-workspace.reading .tree-reader{zoom:.85;height:calc(100% / .85)}
+ .atlas-home.lesson-open .tree-workspace.reading{max-width:1120px}
+}
+.story-word{display:inline-block;opacity:0;animation:spoken-title 1.15s cubic-bezier(.2,.75,.25,1) forwards}
+@keyframes spoken-title{from{opacity:0;transform:translateY(10px);filter:blur(3px)}to{opacity:1;transform:translateY(0);filter:blur(0)}}
+@media(prefers-reduced-motion:reduce){.story-word{animation:none;opacity:1}}
+@media(min-width:901px){
+ .atlas-home.lesson-open main{position:fixed;inset:0;height:100dvh;padding:clamp(32px,5dvh,58px) clamp(32px,5vw,80px);overflow:hidden}
+ .lesson-open .merry-intro{position:absolute;inset:0 auto auto 0;pointer-events:none}
+ .atlas-home.lesson-open .tree-workspace.reading{position:relative;height:100%;width:100%;max-width:1120px;margin:0 auto;align-items:stretch;min-height:0}
+ .atlas-home.lesson-open .tree-workspace.reading .tree-reader{zoom:1;height:100%;min-height:0;align-self:stretch;overflow:hidden;padding-top:4px}
+ .lesson-open .tree-workspace.reading .tree-canvas{height:100%;align-self:center;max-height:100%}
+}
+/* Fit the landing illustration below its story at normal browser zoom. */
+@media(min-width:901px){
+ .atlas-home:not(.lesson-open) main{padding-top:clamp(30px,4dvh,55px);padding-bottom:24px}
+ .atlas-home:not(.lesson-open) .merry-intro h1{font-size:clamp(38px,4.8vw,68px);margin-bottom:10px}
+ .atlas-home:not(.lesson-open) .merry-intro .story-brand{font-size:11px;margin-bottom:10px}
+ .atlas-home:not(.lesson-open) .merry-intro>p:last-child{font-size:15px}
+ .atlas-home:not(.lesson-open) .tree-workspace{margin-top:0}
+ .atlas-home:not(.lesson-open) .tree-canvas{width:100%;max-width:1000px;margin:0 auto}
+ .atlas-home:not(.lesson-open) .learning-tree{display:block;width:100%;height:min(68dvh,700px);object-fit:contain}
+ .atlas-home:not(.lesson-open) .tree-group-labels{left:50%;transform:translateX(-50%);width:min(100%,580px)}
+ .atlas-home:not(.lesson-open) .tree-rotation{margin:0 0 8px}
+ .atlas-home:not(.lesson-open) .tree-progress{margin:6px auto 20px}
+}
+/* Keep generous, symmetric vertical margins around the full detail composition. */
+@media(min-width:901px){
+ .atlas-home.lesson-open main{padding-top:clamp(64px,9dvh,112px);padding-bottom:clamp(64px,9dvh,112px)}
+ .atlas-home.lesson-open .tree-workspace.reading{height:100%;min-height:0}
+ .atlas-home.lesson-open .tree-workspace.reading .tree-reader{height:100%;min-height:0}
+}
+/* Compact, single-line labels in every tree state. */
+.atlas-home .tree-group-labels button,.atlas-home.lesson-open .tree-group-labels button{font-size:clamp(11px,1vw,14px);white-space:nowrap;width:auto;max-width:none;line-height:1.4}
+.atlas-home .tree-group-labels button span{font-size:9px;margin-bottom:5px}
+/* Labels and leaders share one DOM coordinate system in every viewport. */
+.tree-leaders{display:none}
+.atlas-home .tree-group-labels button{position:absolute;display:block;padding-right:0}
+.atlas-home .tree-group-labels button:after{content:'';position:absolute;left:calc(100% + 18px);top:calc(50% + 7px);width:clamp(30px,5vw,80px);height:1px;background:repeating-linear-gradient(to right,#e5edf0 0 3px,transparent 3px 8px);pointer-events:none}
+.atlas-home .tree-group-labels button:before{content:'';position:absolute;left:calc(100% + 18px + clamp(30px,5vw,80px));top:calc(50% + 5px);width:5px;height:5px;border-radius:50%;background:#e5edf0;pointer-events:none}
+.tree-canvas.no-placed .tree-group-labels button:before,.tree-canvas.no-placed .tree-group-labels button:after{display:none}
+/* Move the topic labels clear of the plate. */
+.atlas-home .tree-group-labels button{left:-48px}
+@media(max-width:650px){.atlas-home .tree-group-labels button{left:-8px;font-size:11px}}
+/* Give the exercise its own compact, visible area. */
+.check-header{display:flex;align-items:start;justify-content:space-between;gap:18px}
+.check-header h3{flex-shrink:0;margin:0}.check-header .check-feedback{font-size:12px;line-height:1.4;text-align:right;margin:0;max-width:65%}
+.check-question{margin:12px 0;font-size:14px;line-height:1.5}
+@media(min-width:901px){
+ .lesson-open .tree-reader:has(.reader-check:not([hidden])) .lesson-paper{flex:1 1 18dvh;max-height:25dvh;min-height:90px}
+ .lesson-open .reader-check:not([hidden]){flex:0 0 auto;min-height:180px;max-height:31dvh;padding:18px 20px;overflow-y:auto}
+ .lesson-open .check-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+ .lesson-open .check-options button{min-height:65px;padding:10px 12px;font-size:12px;line-height:1.45}
+}
+@media(max-width:650px){.check-header{display:block}.check-header .check-feedback{text-align:left;max-width:none;margin-top:8px}}
+.tree-star[role=button]{cursor:pointer}.tree-star[role=button]:focus-visible{outline:1px dashed #ffe19a}
+.download-gift-dialog{width:min(540px,90vw);padding:36px;border:1px solid #ffffff65;border-radius:26px;background:#214e79e8;color:#fff6df;box-shadow:inset 0 1px 0 #ffffff50,0 24px 80px #00182b55;backdrop-filter:blur(24px);line-height:1.75}
+.download-gift-dialog::backdrop{background:#0a263c88;backdrop-filter:blur(6px)}
+.download-gift-dialog h2{font:italic 38px/1.1 Cormorant,Georgia,serif;margin:15px 0 24px}.download-gift-dialog .merry-eyebrow{color:#ffe09a}.download-gift-dialog p{font-size:14px}
+.download-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:25px}.download-actions button{border-radius:30px;padding:11px 18px;background:transparent;color:#ffe09a;border:1px solid #ffe09a}.download-actions [data-dismiss-download]{color:#fff5df;border-color:#ffffff45}.download-result{font-size:12px!important;margin:16px 0 0;overflow-wrap:anywhere}
+/* Lift just the selected branch; placement and rotation remain independent. */
+.rotatable-tree .tree-branch .brush-leaves{transition:transform 650ms cubic-bezier(.2,.8,.25,1),filter 350ms ease;transform-box:fill-box;transform-origin:50% 50%}
+.rotatable-tree .tree-branch[aria-pressed=true] .brush-leaves{transform:translateY(-10px) scale(1.045);filter:drop-shadow(0 5px 3px #072d4826)}
+@media(prefers-reduced-motion:reduce){.rotatable-tree .tree-branch .brush-leaves{transition:none}}
+/* Clear selection depth even when the illustration is scaled down. */
+.rotatable-tree .tree-branch[aria-pressed=true] .brush-leaves{animation:none;transform:translateY(-32px) scale(1.10);filter:drop-shadow(0 12px 5px #082b4960);transition:transform 700ms cubic-bezier(.16,.8,.25,1),filter 450ms ease}
+.rotatable-tree .tree-branch[aria-pressed=true] path{stroke:none}
+/* A springy brush response in the full-tree view. */
+body:not(.lesson-open) .rotatable-tree .tree-branch .brush-leaves{transform-origin:50% 85%;transform:translateX(var(--touch-shift,0px)) rotate(var(--touch-angle,0deg));transition:filter 300ms ease}
+@media(prefers-reduced-motion:reduce){body:not(.lesson-open) .rotatable-tree .tree-branch .brush-leaves{transform:none}}
+
+/* Finale: settle into the whole tree, decorate, light it, then snow. */
+.rotatable-tree .tree-lights,.rotatable-tree .tree-ornaments{transition:opacity 850ms ease 800ms}
+.rotatable-tree .tree-star{transition:opacity 900ms ease 1200ms,filter 1200ms ease 1750ms;filter:brightness(.7)}
+.rotatable-tree .tree-fairy-lights{transition:opacity 1100ms ease 1550ms,filter 1200ms ease 1750ms;filter:brightness(.5)}
+.rotatable-tree.celebration-ready .tree-star{filter:brightness(1.12) drop-shadow(0 0 5px #ffe1a050)}
+.rotatable-tree.celebration-ready .tree-fairy-lights{filter:brightness(1.15) drop-shadow(0 0 3px #ffe1a080)}
+.winter-snow:not([hidden]){animation:finale-snow 1400ms ease 2700ms both}
+@keyframes finale-snow{from{opacity:0}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){.rotatable-tree .tree-lights,.rotatable-tree .tree-ornaments,.rotatable-tree .tree-star,.rotatable-tree .tree-fairy-lights{transition:none}.winter-snow:not([hidden]){animation:none}}
+/* Topic overview between the whole tree and an individual lesson. */
+.tree-workspace{position:relative}
+.topic-picker{position:absolute;z-index:4;right:0;top:18%;width:min(340px,35%);padding:25px;border:1px solid #ffffff55;border-radius:23px;background:#163e6155;backdrop-filter:blur(12px);color:#fff6df;box-shadow:inset 0 1px 0 #ffffff40,0 15px 50px #17324720;animation:topic-in 450ms ease both}
+.topic-picker[hidden]{display:none}.topic-picker h2{font:30px/1.1 Cormorant,Georgia,serif}.topic-picker .topic-intro{font-size:13px;line-height:1.6;opacity:.9}.topic-picker ol{padding:0;margin:20px 0 0;list-style:none}.topic-picker li+li{border-top:1px solid #ffffff30}
+.topic-picker li button{width:100%;display:flex;gap:12px;align-items:center;text-align:left;border:0;background:transparent;color:#fff6df;border-radius:0;padding:15px 0;font-size:14px;font-weight:400}.topic-picker li button>span{font-size:10px;color:#ffe09a}.topic-picker li button div{flex:1}.topic-picker small{display:block;font-size:10px;opacity:.75;margin-top:5px}.topic-picker li b{font-weight:400;color:#ffe09a}
+@keyframes topic-in{from{opacity:0;transform:translateX(12px)}to{opacity:1;transform:none}}
+.atlas-home:not(.lesson-open) .topic-open .tree-canvas{transform:translateX(-8%);transition:transform 650ms ease}
+.rotatable-tree.celebration-ready .tree-fairy-lights{filter:brightness(1.1)}
+@media(max-width:900px){.topic-picker{position:relative;top:auto;right:auto;width:100%;max-width:520px;margin:0 auto 25px}.atlas-home:not(.lesson-open) .topic-open .tree-canvas{transform:none}}
+@media(prefers-reduced-motion:reduce){.topic-picker{animation:none}.atlas-home:not(.lesson-open) .topic-open .tree-canvas{transition:none}}
+/* Nothing celebrates or moves before the first lesson. Hide instantly on reset. */
+.rotatable-tree.decorations-hidden .tree-star,.rotatable-tree.decorations-hidden .tree-lights,.rotatable-tree.decorations-hidden .tree-ornaments,.rotatable-tree.decorations-hidden .tree-fairy-lights{visibility:hidden;transition:none;pointer-events:none}
+.is-unstarted .story-word{animation:none;opacity:1;transform:none;filter:none}
+.is-unstarted .tree-branch .brush-leaves{animation:none}
+/* Portrait recording / mobile layout; desktop composition stays unchanged. */
+@media(max-width:900px){
+ .atlas-home{overflow-x:hidden}
+ .atlas-home main,.atlas-home:not(.lesson-open) main{padding:clamp(30px,5dvh,65px) 20px 28px;width:100%;max-width:700px;min-height:100dvh}
+ .atlas-home .merry-intro{padding:8px 0 0;max-height:340px;text-align:center}
+ .atlas-home .merry-intro h1{font-size:clamp(34px,7vw,58px);line-height:1.1;letter-spacing:-.04em;margin:14px auto 16px;max-width:12em}
+ .atlas-home .merry-intro .story-brand{font-size:10px;letter-spacing:.16em;margin:0}
+ .atlas-home .merry-intro>p:last-child{font-size:clamp(12px,2.7vw,17px);line-height:1.6;max-width:34em;margin:0 auto}
+ .atlas-home .tree-workspace{display:block;max-width:100%;margin:20px auto 0}
+ .atlas-home .tree-canvas{width:100%;max-width:650px;margin:0 auto;position:relative}
+ .atlas-home .learning-tree{display:block;width:100%;height:auto;max-height:none;overflow:visible}
+ .atlas-home .tree-group-labels{inset:0;width:100%;transform:none;pointer-events:none}
+ .atlas-home .tree-group-labels button,.atlas-home.lesson-open .tree-group-labels button{left:0;max-width:40%;white-space:normal;text-align:left;font-size:clamp(10px,2.3vw,15px);line-height:1.3;background:transparent}
+ .atlas-home .tree-group-labels button span{font-size:8px;margin-bottom:3px}
+ .atlas-home .tree-group-labels button:before,.atlas-home .tree-group-labels button:after{display:none}
+ .atlas-home .tree-rotation{gap:8px;font-size:10px;max-width:100%;margin:8px auto 16px;justify-content:center}
+ .atlas-home .tree-rotation button{font-size:16px;padding:4px}
+ .atlas-home .tree-rotation [data-reset-view],.atlas-home .tree-rotation [data-auto-rotate],.atlas-home .tree-rotation [data-restore-progress]{font-size:10px}
+ .atlas-home .tree-progress{font-size:11px;margin:12px auto 24px;justify-content:center}
+ .atlas-home .gift-row{display:grid;grid-template-columns:1fr;gap:15px;max-width:320px;margin:auto}
+ .atlas-home .tree-gifts{text-align:center}.atlas-home .learning-gift{font-size:16px}
+ .atlas-home .topic-picker{width:100%;max-width:none;margin:20px 0;padding:22px}
+ .atlas-home .tree-workspace.reading .tree-canvas{width:min(100%,360px);max-width:360px;transform:none;height:auto;position:relative;top:auto;margin:0 auto}
+ .atlas-home .tree-workspace.reading .learning-tree{max-height:35dvh;min-height:210px;width:100%}
+ .lesson-open .tree-group-labels{display:none}
+ .atlas-home .tree-workspace.reading .tree-reader{padding:18px 0 0;margin:0;height:auto;min-height:0;overflow:visible;zoom:1}
+ .lesson-open .tree-reader>h2{font-size:32px}.lesson-open .reader-goal{font-size:13px}
+ .lesson-open .lesson-paper{padding:22px 18px}.lesson-open .lesson-scroll{max-height:42dvh;overflow:auto}
+ .lesson-open .check-options{display:grid;grid-template-columns:1fr;gap:10px}
+ .lesson-open .reader-check{max-height:none;overflow:visible}
+ .lesson-open .deeper-dialog{padding:24px 20px}.download-gift-dialog{padding:26px 22px}
+}
+@media(max-width:900px) and (min-aspect-ratio:1/2) and (max-aspect-ratio:3/4){
+ .atlas-home:not(.lesson-open) .tree-canvas{max-width:min(100%,calc(66dvh * .8542))}
+ .atlas-home:not(.lesson-open) .tree-workspace{margin-top:clamp(15px,3dvh,38px)}
+}
+@media(max-width:900px){
+ .atlas-home .tree-group-labels [data-group="0"]{top:23%!important}
+ .atlas-home .tree-group-labels [data-group="1"]{top:37%!important}
+ .atlas-home .tree-group-labels [data-group="2"]{top:50%!important}
+}
+/* Extra framing and a clearer exploded tier view on phones. */
+@media(max-width:900px){
+ .atlas-home main,.atlas-home:not(.lesson-open) main{padding:clamp(40px,6dvh,75px) clamp(28px,7vw,44px) 40px}
+ .atlas-home .tree-workspace{margin-top:28px}
+ .atlas-home .tree-rotation{padding-inline:6px;margin-top:14px}
+ .atlas-home .topic-picker{margin-top:30px}
+}
+
+/* A soft invitation to pick up the first branch. */
+.is-unstarted .story-word{opacity:0;animation:spoken-title 1.15s cubic-bezier(.2,.75,.25,1) forwards}
+.is-unstarted .tree-group-labels{visibility:hidden;pointer-events:none}
+.start-nudge{display:none;position:absolute;left:58%;top:52%;color:#ffe4a6;pointer-events:none;z-index:2;text-align:center;transform:rotate(-5deg)}
+.is-unstarted .start-nudge{display:block;animation:nudge-arrive 700ms ease 1600ms both}
+.start-nudge span{display:block;font:italic 19px/1.25 Cormorant,Georgia,serif;white-space:nowrap}
+.start-nudge svg{display:block;width:85px;height:65px;margin:3px auto 0;overflow:visible;animation:branch-invitation 2.4s ease-in-out infinite}
+.start-nudge path{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:4 5}
+.lesson-open .start-nudge{display:none}
+@keyframes branch-invitation{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(8px) rotate(3deg)}}
+@keyframes nudge-arrive{from{opacity:0;translate:0 -6px}to{opacity:1;translate:0 0}}
+@media(max-width:900px){.start-nudge{left:39%;top:52%}.start-nudge span{font-size:16px}.start-nudge svg{width:65px;height:52px}}
+@media(prefers-reduced-motion:reduce){.is-unstarted .story-word{animation:none;opacity:1}.is-unstarted .start-nudge,.start-nudge svg{animation:none}}
+.start-nudge{top:44%}
+@media(max-width:900px){.start-nudge{left:36%;top:38%}}
+/* The deeper dialog is light paper, so its diagram needs dark ink. */
+.atlas-home .deeper-dialog .lesson-diagram,.atlas-home .deeper-dialog .lesson-diagram li{color:#234252}
+.atlas-home .deeper-dialog .lesson-diagram figcaption{color:#526f7d}
+.atlas-home .deeper-dialog .lesson-diagram li{border-color:#6d8e9c}
+.atlas-home .deeper-dialog .lesson-diagram li+li:before{color:#42677a}
