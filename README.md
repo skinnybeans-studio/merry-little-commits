@@ -2,6 +2,10 @@
 
 Small steps into code. A gift to yourself.
 
+**在线体验：[Merry Little Commits](https://skinnybeans-studio.github.io/merry-little-commits/?view=start#overview)**
+
+直接打开即可学习，无需下载。
+
 一个为设计师和编程初学者准备的互动学习网站。完成八节课与 quick check，让散落的树枝逐片组成圣诞树；最后点亮装饰、迎来飘雪，并下载课程 Markdown。
 
 ## 下载与运行
